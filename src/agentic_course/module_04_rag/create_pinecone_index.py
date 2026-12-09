@@ -2,8 +2,6 @@ import os
 import time
 
 from dotenv import load_dotenv
-from langchain_core.embeddings import Embeddings
-from langchain_pinecone import PineconeVectorStore
 from pinecone import Pinecone, ServerlessSpec
 
 load_dotenv()
