@@ -1,0 +1,103 @@
+{
+  "$schema": "https://demotime.show/demo-time.schema.json",
+  "title": "Module 04: RAG",
+  "description": "Create a Pinecone index",
+  "demos": [
+    {
+      "title": "Create Pinecone Index",
+      "description": "Create Pinecone index for RAG PDF",
+      "steps": [
+        {
+          "action": "create",
+          "path": "src/agentic_course/module_04_rag/create_pinecone_index.py",
+          "content": "",
+          "overwrite": true
+        },
+        {
+          "action": "open",
+          "path": "src/agentic_course/module_04_rag/create_pinecone_index.py"
+        },
+        {
+          "action": "insert",
+          "path": "src/agentic_course/module_04_rag/create_pinecone_index.py",
+          "contentPath": "snippets/module_04_rag/create_pinecone_index.py",
+          "position": "end"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/module_04_rag/create_pinecone_index.py",
+          "position": "9",
+          "highlightWholeLine": true
+        },
+        {
+          "action": "pause"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/module_04_rag/create_pinecone_index.py",
+          "position": "50:56",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Load data to RAG PDF",
+      "description": "Load data to Pinecone index for RAG PDF",
+      "steps": [
+        {
+          "action": "create",
+          "path": "src/agentic_course/module_04_rag/load_rag_pdf.py",
+          "content": "",
+          "overwrite": true
+        },
+        {
+          "action": "open",
+          "path": "src/agentic_course/module_04_rag/load_rag_pdf.py"
+        },
+        {
+          "action": "insert",
+          "path": "src/agentic_course/module_04_rag/load_rag_pdf.py",
+          "contentPath": "snippets/module_04_rag/load_rag_pdf.py",
+          "position": "end"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/module_04_rag/load_rag_pdf.py",
+          "position": "14",
+          "highlightWholeLine": true
+        },
+        {
+          "action": "pause"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/module_04_rag/load_rag_pdf.py",
+          "position": "19:23",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Query data from RAG PDF",
+      "description": "Query data from Pinecone index for RAG PDF",
+      "steps": [
+        {
+          "action": "create",
+          "path": "src/agentic_course/module_04_rag/query_rag_pdf.py",
+          "content": "",
+          "overwrite": true
+        },
+        {
+          "action": "open",
+          "path": "src/agentic_course/module_04_rag/query_rag_pdf.py"
+        },
+        {
+          "action": "insert",
+          "path": "src/agentic_course/module_04_rag/query_rag_pdf.py",
+          "contentPath": "snippets/module_04_rag/query_rag_pdf.py",
+          "position": "end"
+        }
+      ]
+    }
+  ]
+}

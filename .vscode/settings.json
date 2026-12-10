@@ -4,5 +4,16 @@
         "nlp_flow.egg-info/": true,
         "**/__pycache__": true,
         "**/__init__.py": true
-    }
+    },
+    "demoTime.insertTypingMode": "hacker-typer",
+    "demoTime.hackerTyperChunkSize": 10,
+    "demoTime.insertTypingSpeed": 500,
+    "demoTime.highlightBorderColor": "transparent",
+    "demoTime.highlightBackground": "rgba(19, 142, 151, 0.2)",
+    "demoTime.highlightOpacity": 0.5,
+    "demoTime.highlightBlur": 2,
+    "workbench.statusBar.visible": true,
+    "workbench.editor.showTabs": "multiple",
+    "workbench.activityBar.location": "default",
+    "demoTime.customTheme": ".demo/themes/slate-amber.css"
 }
