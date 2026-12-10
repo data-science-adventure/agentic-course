@@ -5,6 +5,12 @@ description = "Hands-on course on building agents with LangChain and LangGraph"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "flask>=3.1.3",
+    "pyinstaller>=6.22.3",
+    "pyqt6>=6.11.0",
+    "pyqt6-webengine>=6.11.0",
+    "pywebview>=6.2.1",
+    "qtpy>=2.4.3",
     "accelerate>=1.16.0",
     "langchain>=1.3.16",
     "langchain-community>=0.4.2",
@@ -16,6 +22,7 @@ dependencies = [
     "langchain-pinecone==0.2.13",
     "langchain-text-splitters>=1.2.0",
     "langgraph>=0.2.0",
+    "langgraph-checkpoint-sqlite>=2.0.6",
     "pinecone>=6.0.0,<8.0.0",
     "pypdf>=7.1.1",
     "python-dotenv>=1.2.3",
@@ -39,3 +46,5 @@ m3-shopping = "agentic_course.module_03_langgraph.shopping_state_graph:main"
 m4-create-index = "agentic_course.module_04_rag.create_pinecone_index:main"
 m4-load-pdf = "agentic_course.module_04_rag.load_rag_pdf:main"
 m4-query-to-pdf = "agentic_course.module_04_rag.query_rag_pdf:main"
+course-web = "agentic_course.web_app:main"
+course-desktop = "agentic_course.desktop_app:main"

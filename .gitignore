@@ -10,6 +10,7 @@ wheels/
 .venv
 .env
 
+# RAG documents
+rag_data/
 inspect.json
-
 rag.pdf

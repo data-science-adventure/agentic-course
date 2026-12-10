@@ -12,28 +12,59 @@ agentic-course
 ├── agent_output
 │   ├── multi_tool_agent_messages.json
 │   └── shopping_state_graph_messages.json
-├── index.html
+├── blackboard.excalidraw
+├── build.sh
+├── desktop.spec
 ├── llms.excalidraw
 ├── pyproject.toml
+├── rag_data
+│   ├── chat_checkpoints.sqlite
+│   ├── uploads
+│   └── vector_store.sqlite
+├── rag.pdf
 ├── README.md
+├── resources
+│   ├── distance.svg
+│   ├── rag-flow.jpeg
+│   ├── rag-flow.svg
+│   ├── rag-tutorial.svg
+│   └── raq-concepts.svg
 ├── src
-│   ├── agentic_course
-│   │   ├── main.py
-│   │   ├── module_01_basics
-│   │   │   ├── llm_intro.py
-│   │   ├── module_02_tools
-│   │   │   ├── multi_tool_agent.py
-│   │   │   └── simple_tools.py
-│   │   ├── module_03_langgraph
-│   │   │   └── shopping_state_graph.py
-│   │   ├── module_04_rag
-│   │   │   ├── create_pinecone_index.py
-│   │   │   ├── load_rag_pdf.py
-│   │   │   └── query_rag_pdf.py
-│   │   └── utils
-│   │       └── save_message_to_json.py
+│   └── agentic_course
+│       ├── __init__.py
+│       ├── main.py
+│       ├── web_app.py
+│       ├── desktop_app.py
+│       ├── module_01_basics
+│       │   ├── __init__.py
+│       │   └── llm_intro.py
+│       ├── module_02_tools
+│       │   ├── __init__.py
+│       │   ├── multi_tool_agent.py
+│       │   └── simple_tools.py
+│       ├── module_03_langgraph
+│       │   ├── __init__.py
+│       │   └── shopping_state_graph.py
+│       ├── module_04_rag
+│       │   ├── __init__.py
+│       │   ├── create_pinecone_index.py
+│       │   ├── load_rag_pdf.py
+│       │   ├── query_rag_pdf.py
+│       │   ├── rag_engine.py
+│       │   └── rag_routes.py
+│       └── utils
+│           └── save_message_to_json.py
+├── static
+│   └── js
+│       └── rag.js
+├── templates
+│   ├── coming_soon.html
+│   ├── index.html
+│   ├── rag.html
+│   └── react-visualizer.html
 └── uv.lock
 ```
+
 
 ## 🛠️ Core Concepts Covered
 
@@ -57,9 +88,15 @@ agentic-course
 
 ### Module 04: Retrieval-Augmented Generation (RAG) & Pinecone
 
-- **Index Provisioning & Dimension Alignment**: Creating a **Pinecone** serverless index with explicit `dimension` and `metric` (`cosine`) matched to your embedding model (`384` dims for `sentence-transformers/all-MiniLM-L6-v2`, or `1536` dims for `text-embedding-3-small`).
-- **Document Loading & Chunking**: Loading PDFs with `PyPDFLoader` and splitting into overlapping chunks with `RecursiveCharacterTextSplitter` before upserting via `PineconeVectorStore`.
-- **Grounded Generation**: Retrieving relevant chunks with `.as_retriever(...)` and generating answers with `ChatGroq` conditioned on retrieved context.
+
+- **Pinecone Serverless RAG Pipeline (`create_pinecone_index.py`, `load_rag_pdf.py`, `query_rag_pdf.py`)**:
+    - Provisioning a Pinecone index with explicit `dimension` and `metric` (`cosine`) aligned to your embedding model (`384` dims for `sentence-transformers/all-MiniLM-L6-v2`, or `1536` dims for `text-embedding-3-small`).
+    - Loading PDFs with `PyPDFLoader`, chunking with `RecursiveCharacterTextSplitter`, upserting via `PineconeVectorStore`, and querying with `.as_retriever(...)` + `ChatGroq`.
+- **Additional Project — Local CPU RAG & LangGraph Application (`rag_engine.py`, `rag_routes.py`, `rag.html`, `rag.js`)**:
+    - **Local Embeddings & SQLite Vector Store (`SQLiteVectorStore`)**: Generates `384d` normalized embeddings on CPU via `HuggingFaceEmbeddings` (`sentence-transformers/all-MiniLM-L6-v2`) and stores chunks + vectors in `rag_data/vector_store.sqlite` with document upload, listing, and deletion by `doc_id`.
+    - **Stateful LangGraph Retrieval & Generation (`LocalRAGEngine`)**: Orchestrates a `StateGraph` (`RAGState` `TypedDict` with `retrieve` and `generate` `node`s) backed by `SqliteSaver` (`checkpointer`) in `rag_data/chat_checkpoints.sqlite` for multi-turn grounded Q&A with source/page citations using a local CPU Hugging Face causal LM (`Qwen/Qwen2.5-1.5B-Instruct`).
+    - **Shared Web & Desktop Shell (`web_app.py`, `desktop_app.py`, `index.html`)**: Exposes the workspace hub (`/`), `/rag` blueprint routes, and PyWebView desktop window so future agent modules can plug in cleanly.
+
 
 ### Utilities: State Inspection
 
@@ -89,7 +126,7 @@ INDEX_NAME=your_pinecone_index_name
 
 You can run lessons using either the **interactive menu** or direct **CLI script commands**.
 
-### Option A: Interactive Menu (Recommended) 🎨
+### Option A: Interactive Menu (Recommended)
 
 Run the dynamic lesson selector:
 
@@ -97,7 +134,7 @@ Run the dynamic lesson selector:
 uv run show-modules
 ```
 
-### Option B: Direct CLI Execution ⚡
+### Option B: Direct CLI Execution
 
 Execute specific lesson scripts directly:
 
@@ -122,6 +159,16 @@ uv run m4-load-pdf
 
 # Run Module 04: Query Indexed PDF with ChatGroq
 uv run m4-query-pdf
+```
+
+### Option C: Web & Desktop Workspace
+
+```shell
+# Launch Flask web workspace
+uv run course-web
+
+# Launch PyWebView desktop workspace
+uv run course-desktop
 ```
 
 ## 💡 Best Practices for Custom Tools & RAG

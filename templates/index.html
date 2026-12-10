@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-50">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agentic Course — LangChain &amp; LangGraph Workspace</title>
+
+  <!-- Google Fonts & Tailwind CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body
+  class="font-sans h-full flex flex-col text-slate-800 bg-slate-50 antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Header Navigation -->
+  <header class="bg-white border-b border-slate-200 px-6 py-3.5 flex flex-wrap items-center justify-between gap-4 shadow-sm z-10">
+    <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2 text-indigo-600 font-extrabold text-base tracking-wide uppercase">
+        <i data-lucide="cpu" class="w-6 h-6"></i>
+        <span>agentic-course-workspace</span>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+      <a href="/rag"
+        class="group inline-flex items-center gap-2 px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-500 font-semibold text-xs sm:text-sm rounded-lg shadow-xs hover:-translate-y-0.5 hover:shadow-md transition-all duration-200">
+        <i data-lucide="database" class="w-4 h-4 group-hover:scale-110 transition-transform duration-200"></i>
+        <span>RAG Application</span>
+      </a>
+      <a href="/react-visualizer"
+        class="group inline-flex items-center gap-2 px-3.5 py-1.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200/80 hover:border-indigo-200 font-semibold text-xs sm:text-sm rounded-lg hover:-translate-y-0.5 hover:shadow-sm transition-all duration-200">
+        <i data-lucide="workflow" class="w-4 h-4 text-indigo-600 group-hover:scale-110 transition-transform duration-200"></i>
+        <span>ReAct Trace Inspector</span>
+      </a>
+      <a href="/corrective-rag"
+        class="group inline-flex items-center gap-2 px-3.5 py-1.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200/80 hover:border-indigo-200 font-semibold text-xs sm:text-sm rounded-lg hover:-translate-y-0.5 hover:shadow-sm transition-all duration-200">
+        <i data-lucide="git-branch" class="w-4 h-4 text-indigo-600 group-hover:scale-110 transition-transform duration-200"></i>
+        <span>Corrective RAG</span>
+      </a>
+      <a href="/hitl-agent"
+        class="group inline-flex items-center gap-2 px-3.5 py-1.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200/80 hover:border-indigo-200 font-semibold text-xs sm:text-sm rounded-lg hover:-translate-y-0.5 hover:shadow-sm transition-all duration-200">
+        <i data-lucide="shield-check" class="w-4 h-4 text-indigo-600 group-hover:scale-110 transition-transform duration-200"></i>
+        <span>HITL Approval Agent</span>
+      </a>
+      <a href="/supervisor-studio"
+        class="group inline-flex items-center gap-2 px-3.5 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white border border-indigo-500 font-semibold text-xs sm:text-sm rounded-lg shadow-xs hover:-translate-y-0.5 hover:shadow-md transition-all duration-200">
+        <i data-lucide="network" class="w-4 h-4 group-hover:scale-110 transition-transform duration-200"></i>
+        <span>Supervisor Studio</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-1 p-8 overflow-y-auto max-w-7xl mx-auto w-full flex flex-col justify-center gap-8">
+
+    <!-- Hero Banner -->
+    <div class="text-center space-y-3">
+      <div
+        class="inline-flex items-center gap-2 px-3 py-1 bg-indigo-50 border border-indigo-100 rounded-full text-indigo-700 font-bold text-xs uppercase tracking-wider">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        <span>Hands-On Agent Engineering Lab</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+        From Linear RAG to Stateful Multi-Agent Systems
+      </h1>
+      <p class="text-sm sm:text-base text-slate-500 max-w-2xl mx-auto leading-relaxed">
+        Progress from local vector retrieval and tool-calling traces to cyclic LangGraph state machines, human-in-the-loop interrupts, and supervisor orchestration.
+      </p>
+    </div>
+
+    <!-- Application Tools Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+
+      <!-- Card 1: RAG Application (Active) -->
+      <a href="/rag"
+        class="group bg-white p-6 rounded-2xl border-2 border-emerald-200 shadow-sm hover:shadow-md hover:border-emerald-400 transition-all flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+              <i data-lucide="database" class="w-6 h-6"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200">
+              Live
+            </span>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 group-hover:text-emerald-700 transition-colors">
+              RAG Application
+            </h2>
+            <p class="text-xs text-slate-500 leading-relaxed mt-1">
+              Upload or delete PDF/TXT files in a local vector store and chat continuously via LangGraph &amp; local CPU LLM.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-center text-xs font-bold text-emerald-600 group-hover:translate-x-1 transition-transform gap-1">
+          <span>Open RAG Chat</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </div>
+      </a>
+
+      <!-- Card 2: ReAct Trace & Tool-Calling Inspector -->
+      <a href="/react-visualizer"
+        class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div
+              class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+              <i data-lucide="workflow" class="w-6 h-6"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-500 border border-slate-200">
+              Coming Soon
+            </span>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">
+              ReAct Trace &amp; Tool Inspector
+            </h2>
+            <p class="text-xs text-slate-500 leading-relaxed mt-1">
+              Step through Thought → Action → Observation tool-calling loops generated by LangChain's <code>create_agent</code>.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-center text-xs font-bold text-indigo-600 group-hover:translate-x-1 transition-transform gap-1">
+          <span>Preview Lab</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </div>
+      </a>
+
+      <!-- Card 3: Corrective RAG (CRAG) Self-Healing Agent -->
+      <a href="/corrective-rag"
+        class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div
+              class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+              <i data-lucide="git-branch" class="w-6 h-6"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-500 border border-slate-200">
+              Coming Soon
+            </span>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">
+              Corrective RAG (CRAG) Agent
+            </h2>
+            <p class="text-xs text-slate-500 leading-relaxed mt-1">
+              Cyclic LangGraph <code>StateGraph</code> that grades retrieved chunks and routes low-relevance queries to a rewrite loop.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-center text-xs font-bold text-indigo-600 group-hover:translate-x-1 transition-transform gap-1">
+          <span>Preview Lab</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </div>
+      </a>
+
+      <!-- Card 4: Human-in-the-Loop Approval Agent -->
+      <a href="/hitl-agent"
+        class="group bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div
+              class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-500 border border-slate-200">
+              Coming Soon
+            </span>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 group-hover:text-indigo-600 transition-colors">
+              Human-in-the-Loop Approval Agent
+            </h2>
+            <p class="text-xs text-slate-500 leading-relaxed mt-1">
+              Durable <code>checkpointer</code> execution with native <code>interrupt()</code> gates to pause, inspect, and approve sensitive actions.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-center text-xs font-bold text-indigo-600 group-hover:translate-x-1 transition-transform gap-1">
+          <span>Preview Lab</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </div>
+      </a>
+
+      <!-- Card 5: Multi-Agent Supervisor Studio (Featured Gradient Style matching Module Presentation) -->
+      <a href="/supervisor-studio"
+        class="group bg-gradient-to-br from-indigo-600 to-indigo-800 p-6 rounded-2xl border border-indigo-500 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between gap-6 text-white">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center text-white group-hover:bg-white group-hover:text-indigo-700 transition-colors">
+              <i data-lucide="network" class="w-6 h-6"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-white/15 text-amber-200 border border-white/20">
+              Coming Soon
+            </span>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-400/20 border border-amber-300/30 text-amber-200 text-[10px] font-bold uppercase tracking-wider mb-1.5">
+              Capstone • Multi-Agent LangGraph
+            </div>
+            <h2 class="text-lg font-bold text-white">
+              Multi-Agent Supervisor Studio
+            </h2>
+            <p class="text-xs text-indigo-100/90 leading-relaxed mt-1">
+              Supervisor <code>StateGraph</code> coordinating specialized Researcher, Tool Executor, and Critic nodes over shared typed state.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-center text-xs font-bold text-amber-200 group-hover:translate-x-1 transition-transform gap-1">
+          <span>Explore Capstone</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 px-6 py-3 text-center text-xs text-slate-400 font-medium">
+    agentic-course &copy; LangChain &amp; LangGraph Engineering Workspace
+  </footer>
+
+  <script>
+    if (window.lucide && typeof window.lucide.createIcons === 'function') {
+      window.lucide.createIcons();
+    }
+  </script>
+</body>
+
+</html>
