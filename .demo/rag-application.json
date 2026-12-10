@@ -4,137 +4,7 @@
   "description": "Build a persistent local RAG application combining LangChain loaders/embeddings with a LangGraph StateGraph and SqliteSaver checkpointer",
   "demos": [
     {
-      "title": "01. Build LocalRAGEngine (LangGraph StateGraph + SQLite)",
-      "description": "Create rag_engine.py with RAGState TypedDict, SQLiteVectorStore, and SqliteSaver checkpointer",
-      "steps": [
-        {
-          "action": "create",
-          "path": "src/agentic_course/module_04_rag/rag_engine.py",
-          "content": "",
-          "overwrite": true
-        },
-        {
-          "action": "open",
-          "path": "src/agentic_course/module_04_rag/rag_engine.py"
-        },
-        {
-          "action": "insert",
-          "path": "src/agentic_course/module_04_rag/rag_engine.py",
-          "contentPath": "snippets/module_04_rag/rag_app/rag_engine.py",
-          "position": "end"
-        },
-        {
-          "action": "highlight",
-          "path": "src/agentic_course/module_04_rag/rag_engine.py",
-          "position": "23:30",
-          "highlightWholeLine": true
-        },
-        {
-          "action": "pause"
-        },
-        {
-          "action": "highlight",
-          "path": "src/agentic_course/module_04_rag/rag_engine.py",
-          "position": "159:165",
-          "highlightWholeLine": true
-        },
-        {
-          "action": "pause"
-        },
-        {
-          "action": "highlight",
-          "path": "src/agentic_course/module_04_rag/rag_engine.py",
-          "position": "235:241",
-          "highlightWholeLine": true
-        }
-      ]
-    },
-    {
-      "title": "02. Expose Module 04 Flask Blueprint",
-      "description": "Create rag_routes.py to expose /rag and /api/rag/* endpoints",
-      "steps": [
-        {
-          "action": "create",
-          "path": "src/agentic_course/module_04_rag/rag_routes.py",
-          "content": "",
-          "overwrite": true
-        },
-        {
-          "action": "open",
-          "path": "src/agentic_course/module_04_rag/rag_routes.py"
-        },
-        {
-          "action": "insert",
-          "path": "src/agentic_course/module_04_rag/rag_routes.py",
-          "contentPath": "snippets/module_04_rag/rag_app/rag_routes.py",
-          "position": "end"
-        },
-        {
-          "action": "highlight",
-          "path": "src/agentic_course/module_04_rag/rag_routes.py",
-          "position": "11:15",
-          "highlightWholeLine": true
-        },
-        {
-          "action": "pause"
-        },
-        {
-          "action": "highlight",
-          "path": "src/agentic_course/module_04_rag/rag_routes.py",
-          "position": "60:72",
-          "highlightWholeLine": true
-        }
-      ]
-    },
-    {
-      "title": "03. Wire Shared Web & Desktop Shells",
-      "description": "Register rag_bp on web_app.py and launch via PyWebView in desktop_app.py",
-      "steps": [
-        {
-          "action": "create",
-          "path": "src/agentic_course/web_app.py",
-          "content": "",
-          "overwrite": true
-        },
-        {
-          "action": "open",
-          "path": "src/agentic_course/web_app.py"
-        },
-        {
-          "action": "insert",
-          "path": "src/agentic_course/web_app.py",
-          "contentPath": "snippets/module_04_rag/rag_app/web_app.py",
-          "position": "end"
-        },
-        {
-          "action": "highlight",
-          "path": "src/agentic_course/web_app.py",
-          "position": "20:23",
-          "highlightWholeLine": true
-        },
-        {
-          "action": "pause"
-        },
-        {
-          "action": "create",
-          "path": "src/agentic_course/desktop_app.py",
-          "content": "",
-          "overwrite": true
-        },
-        {
-          "action": "open",
-          "path": "src/agentic_course/desktop_app.py"
-        },
-        {
-          "action": "insert",
-          "path": "src/agentic_course/desktop_app.py",
-          "contentPath": "snippets/module_04_rag/rag_app/desktop_app.py",
-          "position": "end"
-        }
-      ]
-    },
-    {
-      "title": "04. Add Workspace Hub & RAG Chat Frontend",
+      "title": "01. Add Workspace Hub & RAG Chat Frontend",
       "description": "Populate index.html, rag.html, and static/js/rag.js",
       "steps": [
         {
@@ -146,6 +16,7 @@
         {
           "action": "insert",
           "path": "templates/index.html",
+          "insertTypingMode": "instant",
           "contentPath": "snippets/module_04_rag/rag_app/index.html",
           "position": "end"
         },
@@ -162,24 +33,96 @@
         {
           "action": "insert",
           "path": "templates/rag.html",
+          "insertTypingMode": "instant",
           "contentPath": "snippets/module_04_rag/rag_app/rag.html",
           "position": "end"
-        },
+        }
+      ]
+    },
+    {
+      "title": "02. Wire Shared Web & Desktop Shells",
+      "description": "Register rag_bp on web_app.py and launch via PyWebView in desktop_app.py",
+      "steps": [
         {
           "action": "create",
-          "path": "static/js/rag.js",
+          "path": "src/agentic_course/web_app.py",
           "content": "",
           "overwrite": true
         },
         {
           "action": "open",
-          "path": "static/js/rag.js"
+          "path": "src/agentic_course/web_app.py"
         },
         {
           "action": "insert",
-          "path": "static/js/rag.js",
-          "contentPath": "snippets/module_04_rag/rag_app/rag.js",
+          "path": "src/agentic_course/web_app.py",
+          "insertTypingMode": "instant",
+          "contentPath": "snippets/module_04_rag/rag_app/web_app.py",
           "position": "end"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/web_app.py",
+          "position": "20:23",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "03. Expose Module 04 Flask Blueprint",
+      "description": "Create rag_routes.py to expose /rag and /api/rag/* endpoints",
+      "steps": [
+        {
+          "action": "create",
+          "path": "src/agentic_course/module_04_rag/rag_routes.py",
+          "content": "",
+          "overwrite": true
+        },
+        {
+          "action": "open",
+          "path": "src/agentic_course/module_04_rag/rag_routes.py"
+        },
+        {
+          "action": "insert",
+          "insertTypingMode": "hacker-typer",
+          "path": "src/agentic_course/module_04_rag/rag_routes.py",
+          "contentPath": "snippets/module_04_rag/rag_app/rag_routes.py",
+          "position": "end"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/module_04_rag/rag_routes.py",
+          "position": "11:15",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "04. Build LocalRAGEngine (LangGraph StateGraph + SQLite)",
+      "description": "Create rag_engine.py with RAGState TypedDict, SQLiteVectorStore, and SqliteSaver checkpointer",
+      "steps": [
+        {
+          "action": "create",
+          "path": "src/agentic_course/module_04_rag/rag_engine.py",
+          "content": "",
+          "overwrite": true
+        },
+        {
+          "action": "open",
+          "path": "src/agentic_course/module_04_rag/rag_engine.py"
+        },
+        {
+          "action": "insert",
+          "insertTypingMode": "hacker-typer",
+          "path": "src/agentic_course/module_04_rag/rag_engine.py",
+          "contentPath": "snippets/module_04_rag/rag_app/rag_engine.py",
+          "position": "end"
+        },
+        {
+          "action": "highlight",
+          "path": "src/agentic_course/module_04_rag/rag_engine.py",
+          "position": "23:30",
+          "highlightWholeLine": true
         }
       ]
     }

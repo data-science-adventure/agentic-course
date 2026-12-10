@@ -2,9 +2,11 @@
   "$schema": "https://demotime.show/demo-time.schema.json",
   "title": "Module 04: RAG",
   "description": "Create a Pinecone index",
+  "disabled": true,
   "demos": [
     {
       "title": "Create Pinecone Index",
+      "disabled": true,
       "description": "Create Pinecone index for RAG PDF",
       "steps": [
         {
@@ -42,6 +44,7 @@
     },
     {
       "title": "Load data to RAG PDF",
+      "disabled": true,
       "description": "Load data to Pinecone index for RAG PDF",
       "steps": [
         {
@@ -79,6 +82,7 @@
     },
     {
       "title": "Query data from RAG PDF",
+      "disabled": true,
       "description": "Query data from Pinecone index for RAG PDF",
       "steps": [
         {

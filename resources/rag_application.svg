@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" font-family="&#39;Plus Jakarta Sans&#39;, Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06" />
+    </filter>
+
+    
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5" />
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  
+  <rect width="1160" height="540" rx="18" fill="#f8fafc" />
+
+  
+  <rect x="24" y="20" width="1112" height="54" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" filter="url(#cardShadow)" />
+  <text x="46" y="52" font-size="17" font-weight="800" fill="#0f172a">Local CPU RAG Application — End-to-End Architecture</text>
+  <rect x="822" y="34" width="296" height="26" rx="13" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+  <text x="970" y="51" text-anchor="middle" font-size="11.5" font-weight="700" fill="#047857">Flask + LangChain + LangGraph + SQLite</text>
+
+  
+  
+  
+  <g transform="translate(24, 94)">
+    <rect width="230" height="422" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <rect width="230" height="38" rx="16" fill="#eff6ff" />
+    <rect y="22" width="230" height="16" fill="#eff6ff" />
+    <line x1="0" y1="38" x2="230" y2="38" stroke="#dbeafe" stroke-width="1.5" />
+    <text x="115" y="24" text-anchor="middle" font-size="12" font-weight="800" fill="#1d4ed8" letter-spacing="0.5">1. FRONTEND (BROWSER / QT)</text>
+
+    
+    <rect x="16" y="54" width="198" height="112" rx="12" fill="#f8fafc" stroke="#93c5fd" stroke-width="1.5" />
+    <text x="28" y="76" font-size="12.5" font-weight="700" fill="#1e3a8a">templates/rag.html</text>
+    <text x="28" y="96" font-size="11" fill="#475569">• Document Upload Dropzone</text>
+    <text x="28" y="114" font-size="11" fill="#475569">• Indexed Docs &amp; Delete UI</text>
+    <text x="28" y="132" font-size="11" fill="#475569">• Multi-Turn Chat &amp; Citations</text>
+    <rect x="28" y="142" width="124" height="18" rx="5" fill="#dbeafe" />
+    <text x="90" y="154" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">PyWebView / Browser</text>
+
+    
+    <rect x="16" y="182" width="198" height="134" rx="12" fill="#f8fafc" stroke="#93c5fd" stroke-width="1.5" />
+    <text x="28" y="204" font-size="12.5" font-weight="700" fill="#1e3a8a">static/js/rag.js</text>
+    <text x="28" y="224" font-size="11" fill="#475569">• FormData File Upload</text>
+    <text x="28" y="242" font-size="11" fill="#475569">• DELETE /documents/&lt;id&gt;</text>
+    <text x="28" y="260" font-size="11" fill="#475569">• Tracks session thread_id</text>
+    <text x="28" y="278" font-size="11" fill="#475569">• Renders [File | Page] scores</text>
+    <rect x="28" y="288" width="132" height="18" rx="5" fill="#e0e7ff" />
+    <text x="94" y="300" text-anchor="middle" font-size="10" font-family="monospace" font-weight="700" fill="#3730a3">thread_id: "rag-..."</text>
+
+    
+    <rect x="16" y="332" width="198" height="72" rx="10" fill="#f1f5f9" />
+    <text x="28" y="352" font-size="10.5" font-weight="700" fill="#334155">Stateless Presentation</text>
+    <text x="28" y="369" font-size="10" fill="#64748b">No prompt assembly or chat</text>
+    <text x="28" y="384" font-size="10" fill="#64748b">history stored in browser JS.</text>
+  </g>
+
+  
+  
+  
+  <g transform="translate(302, 94)">
+    <rect width="236" height="422" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <rect width="236" height="38" rx="16" fill="#eef2ff" />
+    <rect y="22" width="236" height="16" fill="#eef2ff" />
+    <line x1="0" y1="38" x2="236" y2="38" stroke="#e0e7ff" stroke-width="1.5" />
+    <text x="118" y="24" text-anchor="middle" font-size="12" font-weight="800" fill="#4338ca" letter-spacing="0.5">2. FLASK SERVER &amp; REST API</text>
+
+    
+    <rect x="16" y="52" width="204" height="52" rx="10" fill="#f8fafc" stroke="#c7d2fe" stroke-width="1.5" />
+    <text x="28" y="72" font-size="11.5" font-weight="700" fill="#312e81">web_app.py / desktop_app.py</text>
+    <text x="28" y="90" font-size="10.5" fill="#4f46e5">Registers Blueprint: rag_bp</text>
+
+    
+    <rect x="16" y="118" width="204" height="62" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5" />
+    <text x="28" y="138" font-size="11" font-family="monospace" font-weight="700" fill="#065f46">POST /api/rag/upload</text>
+    <text x="28" y="156" font-size="10.5" fill="#047857">Saves file &amp; triggers chunking</text>
+    <text x="28" y="170" font-size="10" fill="#059669">+ 384d vector indexing</text>
+
+    
+    <rect x="16" y="192" width="204" height="68" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5" />
+    <text x="28" y="212" font-size="11" font-family="monospace" font-weight="700" fill="#92400e">GET /api/rag/documents</text>
+    <text x="28" y="229" font-size="11" font-family="monospace" font-weight="700" fill="#b45309">DELETE /documents/&lt;id&gt;</text>
+    <text x="28" y="247" font-size="10.5" fill="#78350f">Lists or deletes doc chunks</text>
+
+    
+    <rect x="16" y="274" width="204" height="76" rx="10" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.5" />
+    <text x="28" y="294" font-size="11" font-family="monospace" font-weight="700" fill="#3730a3">POST /api/rag/chat</text>
+    <text x="28" y="312" font-size="10.5" fill="#4338ca">Payload: {question, thread_id}</text>
+    <text x="28" y="328" font-size="10.5" fill="#4338ca">Returns: {answer, sources[]}</text>
+
+    
+    <rect x="16" y="362" width="204" height="42" rx="8" fill="#f1f5f9" />
+    <text x="118" y="381" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">rag_routes.py (Blueprint)</text>
+    <text x="118" y="395" text-anchor="middle" font-size="9.5" fill="#64748b">Decouples HTTP from LangGraph</text>
+  </g>
+
+  
+  
+  
+  <g transform="translate(586, 94)">
+    <rect width="300" height="422" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <rect width="300" height="38" rx="16" fill="#ecfdf5" />
+    <rect y="22" width="300" height="16" fill="#ecfdf5" />
+    <line x1="0" y1="38" x2="300" y2="38" stroke="#d1fae5" stroke-width="1.5" />
+    <text x="150" y="24" text-anchor="middle" font-size="12" font-weight="800" fill="#065f46" letter-spacing="0.5">3. RAG ENGINE (rag_engine.py)</text>
+
+    
+    <rect x="16" y="52" width="268" height="84" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" />
+    <text x="28" y="72" font-size="11.5" font-weight="800" fill="#166534">LangChain Ingestion Pipeline</text>
+    <text x="28" y="90" font-size="10.5" fill="#15803d">1. PyPDFLoader / TextLoader</text>
+    <text x="28" y="106" font-size="10.5" fill="#15803d">2. RecursiveCharacterTextSplitter (800/120)</text>
+    <text x="28" y="122" font-size="10.5" fill="#15803d">3. all-MiniLM-L6-v2 (384d CPU Embedder)</text>
+
+    
+    <rect x="16" y="150" width="268" height="254" rx="12" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1.5" />
+    <text x="28" y="170" font-size="11.5" font-weight="800" fill="#6b21a8">LangGraph StateGraph Runtime</text>
+
+    
+    <rect x="28" y="180" width="244" height="36" rx="8" fill="#ffffff" stroke="#c084fc" stroke-width="1" />
+    <text x="40" y="196" font-size="10" font-family="monospace" font-weight="700" fill="#7e22ce">RAGState(TypedDict):</text>
+    <text x="40" y="209" font-size="9.5" font-family="monospace" fill="#581c87">messages, question, context, sources, answer</text>
+
+    
+    <rect x="40" y="230" width="220" height="50" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5" />
+    <text x="150" y="250" text-anchor="middle" font-size="11.5" font-weight="800" fill="#312e81">Node 1: retrieve_node</text>
+    <text x="150" y="267" text-anchor="middle" font-size="10" fill="#4338ca">Top-4 Cosine Search → formats [File | Page]</text>
+
+    
+    <line x1="150" y1="280" x2="150" y2="306" stroke="#4f46e5" stroke-width="2" marker-end="url(#arrowIndigo)" />
+
+    
+    <rect x="40" y="310" width="220" height="80" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5" />
+    <text x="150" y="330" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e1b4b">Node 2: generate_node</text>
+    <text x="150" y="347" text-anchor="middle" font-size="10" fill="#475569">Loads history + context into ChatML prompt</text>
+    <rect x="56" y="357" width="188" height="22" rx="6" fill="#fef3c7" stroke="#fcd34d" stroke-width="1" />
+    <text x="150" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">Qwen/Qwen2.5-1.5B-Instruct (CPU)</text>
+  </g>
+
+  
+  
+  
+  <g transform="translate(934, 94)">
+    <rect width="202" height="422" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardShadow)" />
+    <rect width="202" height="38" rx="16" fill="#fffbeb" />
+    <rect y="22" width="202" height="16" fill="#fffbeb" />
+    <line x1="0" y1="38" x2="202" y2="38" stroke="#fde68a" stroke-width="1.5" />
+    <text x="101" y="24" text-anchor="middle" font-size="11.5" font-weight="800" fill="#92400e" letter-spacing="0.4">4. LOCAL STORAGE (rag_data/)</text>
+
+    
+    <rect x="14" y="54" width="174" height="156" rx="12" fill="#f8fafc" stroke="#34d399" stroke-width="1.5" />
+    <text x="26" y="76" font-size="12" font-weight="800" fill="#065f46">vector_store.sqlite</text>
+    <text x="26" y="94" font-size="10.5" font-weight="700" fill="#047857">SQLiteVectorStore</text>
+    <text x="26" y="114" font-size="10" fill="#475569">• Table: document_chunks</text>
+    <text x="26" y="130" font-size="10" fill="#475569">• 384d float32 BLOB vectors</text>
+    <text x="26" y="146" font-size="10" fill="#475569">• NumPy Cosine Similarity</text>
+    <text x="26" y="162" font-size="10" fill="#475569">• DELETE WHERE doc_id=?</text>
+    <rect x="26" y="176" width="150" height="20" rx="5" fill="#d1fae5" />
+    <text x="101" y="189" text-anchor="middle" font-size="9.5" font-weight="700" fill="#065f46">Persistent Disk Vectors</text>
+
+    
+    <rect x="14" y="228" width="174" height="132" rx="12" fill="#f8fafc" stroke="#a78bfa" stroke-width="1.5" />
+    <text x="26" y="250" font-size="11.5" font-weight="800" fill="#5b21b6">chat_checkpoints.sqlite</text>
+    <text x="26" y="268" font-size="10.5" font-weight="700" fill="#6d28d9">SqliteSaver Checkpointer</text>
+    <text x="26" y="288" font-size="10" fill="#475569">• Keyed by thread_id</text>
+    <text x="26" y="304" font-size="10" fill="#475569">• Persists RAGState turns</text>
+    <text x="26" y="320" font-size="10" fill="#475569">• add_messages reducer</text>
+    <rect x="26" y="330" width="150" height="20" rx="5" fill="#ede9fe" />
+    <text x="101" y="343" text-anchor="middle" font-size="9.5" font-weight="700" fill="#5b21b6">Durable Multi-Turn Memory</text>
+
+    
+    <rect x="14" y="372" width="174" height="32" rx="8" fill="#f1f5f9" />
+    <text x="101" y="392" text-anchor="middle" font-size="10" font-family="monospace" font-weight="700" fill="#475569">rag_data/uploads/*</text>
+  </g>
+
+  
+  
+  
+
+  
+  <line x1="254" y1="242" x2="298" y2="242" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arrowIndigo)" />
+  <line x1="302" y1="312" x2="258" y2="312" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrowSlate)" />
+  <text x="278" y="233" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4f46e5">HTTP</text>
+  <text x="278" y="326" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">JSON</text>
+
+  
+  <line x1="538" y1="184" x2="582" y2="184" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowEmerald)" />
+
+  
+  <path d="M 538 318 L 562 318 L 562 214 L 930 214" fill="none" stroke="#d97706" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrowAmber)" />
+
+  
+  <line x1="538" y1="402" x2="582" y2="402" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arrowIndigo)" />
+
+  
+  <line x1="886" y1="184" x2="930" y2="184" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowEmerald)" />
+
+  
+  <line x1="862" y1="348" x2="930" y2="262" stroke="#059669" stroke-width="2" marker-end="url(#arrowEmerald)" />
+
+  
+  <line x1="886" y1="392" x2="930" y2="392" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arrowIndigo)" />
+</svg>
