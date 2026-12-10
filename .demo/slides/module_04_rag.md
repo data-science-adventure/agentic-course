@@ -40,6 +40,10 @@ layout: default
 2. **Dense Embeddings:** Map text into fixed-dimension vectors (`384d`) to solve the **vocabulary mismatch** problem
 3. **Vector Database & Similarity:** Index vectors and metadata for fast nearest-neighbor lookup (`cosine` similarity)
 4. **Prompt Augmentation & Grounded LLM:** Inject top-$k$ passages into the prompt and instruct the model to answer **only** from context
+---
+layout: image
+image: resources/rag-flow.jpeg
+---
 
 ---
 layout: default

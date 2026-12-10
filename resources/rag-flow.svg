@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; fill: #0F172A; }
+      .badge-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #FFFFFF; }
+      .node-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #0F172A; text-anchor: middle; }
+      .node-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #475569; text-anchor: middle; }
+    </style>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06" />
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <g id="doc-tile">
+      <path d="M 0 0 L 26 0 L 34 8 L 34 42 L 0 42 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" />
+      <rect x="4" y="6" width="8" height="8" rx="1" fill="#2563EB" />
+      <rect x="14" y="6" width="8" height="8" rx="1" fill="#CBD5E1" />
+      <rect x="4" y="17" width="8" height="8" rx="1" fill="#CBD5E1" />
+      <rect x="14" y="17" width="8" height="8" rx="1" fill="#2563EB" />
+      <rect x="24" y="17" width="6" height="8" rx="1" fill="#CBD5E1" />
+      <rect x="4" y="28" width="8" height="8" rx="1" fill="#2563EB" />
+      <rect x="14" y="28" width="8" height="8" rx="1" fill="#CBD5E1" />
+      <rect x="24" y="28" width="6" height="8" rx="1" fill="#2563EB" />
+    </g>
+  </defs>
+
+  
+  <rect width="1400" height="760" fill="#F8FAFC" />
+
+  
+  <text x="56" y="72" class="title">Retrieval-Augmented Generation (RAG) Query Flow</text>
+  <rect x="1156" y="44" width="188" height="36" rx="18" fill="#0F172A" />
+  <text x="1250" y="67" class="badge-text" text-anchor="middle">Query &amp; Generation</text>
+  <line x1="56" y1="104" x2="1344" y2="104" stroke="#E2E8F0" stroke-width="1.5" />
+
+  
+  <rect x="56" y="156" width="1288" height="540" rx="22" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="2" filter="url(#card-shadow)" />
+
+  
+  <path d="M 186 382 L 186 242 Q 186 208 220 208 L 748 208 Q 782 208 782 242 L 782 374" fill="none" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow)" />
+
+  
+  <g transform="translate(96, 384)">
+    <rect width="180" height="168" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.8" filter="url(#card-shadow)" />
+    <circle cx="90" cy="48" r="22" fill="#ECFDF5" stroke="#059669" stroke-width="2" />
+    <circle cx="90" cy="43" r="6" fill="#059669" />
+    <path d="M 79 58 C 79 52 101 52 101 58" fill="#059669" />
+    <text x="90" y="102" class="node-title">Question</text>
+    <rect x="34" y="118" width="112" height="26" rx="13" fill="#ECFDF5" />
+    <text x="90" y="135" class="node-sub" style="fill:#065F46;">User Query</text>
+  </g>
+
+  
+  <line x1="282" y1="468" x2="324" y2="468" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow)" />
+
+  
+  <g transform="translate(332, 260)">
+    <rect width="310" height="360" rx="16" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.8" filter="url(#card-shadow)" />
+    <text x="155" y="42" class="node-title">RETRIEVE</text>
+
+    
+    <use href="#doc-tile" x="72" y="72" />
+    <use href="#doc-tile" x="138" y="72" />
+    <use href="#doc-tile" x="204" y="72" />
+
+    <use href="#doc-tile" x="72" y="146" />
+    
+    <g transform="translate(136, 148)">
+      <circle cx="17" cy="17" r="12" fill="none" stroke="#475569" stroke-width="2.5" />
+      <line x1="26" y1="26" x2="35" y2="35" stroke="#475569" stroke-width="2.8" stroke-linecap="round" />
+    </g>
+    <use href="#doc-tile" x="204" y="146" />
+
+    <use href="#doc-tile" x="72" y="220" />
+    <use href="#doc-tile" x="138" y="220" />
+    <use href="#doc-tile" x="204" y="220" />
+
+    <rect x="65" y="304" width="180" height="28" rx="14" fill="#EFF6FF" />
+    <text x="155" y="323" class="node-sub" style="fill:#1D4ED8;">Vector Store Search</text>
+  </g>
+
+  
+  <line x1="648" y1="468" x2="686" y2="468" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow)" />
+
+  
+  <g transform="translate(692, 384)">
+    <rect width="180" height="168" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.8" filter="url(#card-shadow)" />
+    <path d="M 70 36 Q 70 26 82 26 L 98 26 Q 110 26 110 36 L 110 48 Q 110 58 98 58 L 86 58 L 78 65 L 80 58 Q 70 57 70 48 Z" fill="none" stroke="#475569" stroke-width="2" />
+    <line x1="90" y1="36" x2="90" y2="48" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+    <line x1="84" y1="42" x2="96" y2="42" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+    <text x="90" y="102" class="node-title">PROMPT</text>
+    <rect x="24" y="118" width="132" height="26" rx="13" fill="#F1F5F9" />
+    <text x="90" y="135" class="node-sub">Augmented Context</text>
+  </g>
+
+  
+  <line x1="878" y1="468" x2="914" y2="468" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow)" />
+
+  
+  <g transform="translate(920, 384)">
+    <rect width="180" height="168" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2" filter="url(#card-shadow)" />
+    <g transform="translate(90, 46)" stroke="#EA580C" stroke-width="2" fill="none">
+      <polygon points="0,-20 18,-10 18,10 0,20 -18,10 -18,-10" />
+      <line x1="0" y1="-20" x2="0" y2="20" />
+      <line x1="-18" y1="-10" x2="18" y2="10" />
+      <line x1="18" y1="-10" x2="-18" y2="10" />
+    </g>
+    <text x="90" y="102" class="node-title">LLM</text>
+    <rect x="26" y="118" width="128" height="26" rx="13" fill="#FFEDD5" />
+    <text x="90" y="135" class="node-sub" style="fill:#9A3412;">Language Model</text>
+  </g>
+
+  
+  <line x1="1106" y1="468" x2="1138" y2="468" stroke="#475569" stroke-width="2.2" marker-end="url(#arrow)" />
+
+  
+  <g transform="translate(1144, 384)">
+    <rect width="168" height="168" rx="14" fill="#D1FAE5" stroke="#10B981" stroke-width="2.2" filter="url(#card-shadow)" />
+    <circle cx="84" cy="46" r="20" fill="#ECFDF5" stroke="#059669" stroke-width="2.2" />
+    <polyline points="75,46 81,52 94,39" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="84" y="102" class="node-title">Answer</text>
+    <rect x="20" y="118" width="128" height="26" rx="13" fill="#FFFFFF" />
+    <text x="84" y="135" class="node-sub" style="fill:#065F46;">Grounded Output</text>
+  </g>
+</svg>
